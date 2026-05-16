@@ -1,0 +1,64 @@
+.box{
+    border: 5px solid black ;
+    padding: 25px 25px;
+}
+
+.box-2{
+    border: 5px solid black ;
+    padding: 25px 25px;
+    align-content: center;
+    justify-content: center;/* vertical centering */
+    text-align: center; 
+}
+
+.button-magic{
+    display: flex;
+    justify-content: center; /* center the button group horizontally */
+    gap: 12px;               /* space between each button */
+    margin-top: 12px;        /* pushes the buttons slightly down from the box above */
+    /* keep existing horizontal margins if you want */
+    margin-left: 25px;
+    margin-right: 25px;
+}
+
+.menu-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: auto;
+    min-height: 56px;
+    border-radius: 20px;
+}
+
+
+
+.menu-container img{
+    width: 40px;
+    height: auto;
+}
+
+.menu-container ul{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    
+}
+
+.menu-container ul li{
+    display: inline-block;
+    padding: 6px 10px;
+    color: #000;
+    font-size: 16px;
+    white-space: nowrap;
+}
+
+.menu-container button{
+    background: black;
+    color: white;
+    padding: 6px 12px;
+    border: none;
+    font-size: 14px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
